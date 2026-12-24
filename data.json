@@ -1,0 +1,3836 @@
+{
+ "event": "2026 세계선교교회 유초등부 연말 시상식",
+ "theme": "하나님 나라의 망대",
+ "children": [
+  {
+   "id": "01",
+   "name": "허은우",
+   "grade": "1학년",
+   "award": "리빙스턴의 용기 망대 상",
+   "hero": "데이비드 리빙스턴",
+   "heroEn": "David Livingstone",
+   "bgm": "audio/bgm-he-leadeth-me.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/01-1.webp",
+     "particle": "dust",
+     "icon": "compass",
+     "imagePrompt": "A Victorian explorer in a brown coat and peaked cap seen from behind, standing on a grassy ridge with a walking staff, looking out over a vast golden African savanna at sunrise with acacia trees and a winding river. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "아무도 가지 않던 미지의 땅으로 두려움 없이 걸어간 사람, 믿음의 탐험가 리빙스턴을 아시나요?",
+       "audio": "audio/01-1.mp3",
+       "dur": 7.5,
+       "cues": [
+        [
+         0.15,
+         "아무도 가지 않던 미지의 땅으로"
+        ],
+        [
+         2.43,
+         "두려움 없이 걸어간 사람,"
+        ],
+        [
+         4.29,
+         "믿음의 탐험가 리빙스턴을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/01-2.webp",
+     "particle": "leaf",
+     "icon": "boot",
+     "imagePrompt": "The same explorer walking a narrow path through dense green jungle under a blazing sun, a watchful lion half hidden in tall grass at a safe distance, brave but gentle mood. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "오래전, 리빙스턴은 복음을 전하기 위해 머나먼 아프리카로 떠났어요. 뜨거운 태양과 험한 밀림, 사자의 위협 앞에서도 그는 결코 발걸음을 멈추지 않았죠.",
+       "audio": "audio/01-2.mp3",
+       "dur": 11.85,
+       "cues": [
+        [
+         0.15,
+         "오래전, 리빙스턴은 복음을 전하기"
+        ],
+        [
+         2.41,
+         "위해 머나먼 아프리카로 떠났어요."
+        ],
+        [
+         5.27,
+         "뜨거운 태양과 험한 밀림,"
+        ],
+        [
+         7.27,
+         "사자의 위협 앞에서도 그는"
+        ],
+        [
+         9.27,
+         "결코 발걸음을 멈추지 않았죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/01-3.webp",
+     "particle": "firefly",
+     "icon": "lantern",
+     "imagePrompt": "Night on the savanna, the explorer kneeling in prayer beside a glowing lantern in front of a small tent, warm light spreading outward over the dark land, a huge starry sky. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "그가 끝까지 용기를 낼 수 있었던 비밀은 딱 하나! ‘하나님이 언제나 나와 함께하신다’는 믿음이었어요. 그 당당한 용기 덕분에 어두운 땅에 복음의 빛이 비추었답니다.",
+       "audio": "audio/01-3.mp3",
+       "dur": 12.05,
+       "cues": [
+        [
+         0.15,
+         "그가 끝까지 용기를 낼 수"
+        ],
+        [
+         1.79,
+         "있었던 비밀은 딱 하나!"
+        ],
+        [
+         3.65,
+         "‘하나님이 언제나 나와"
+        ],
+        [
+         5.25,
+         "함께하신다’는 믿음이었어요."
+        ],
+        [
+         7.34,
+         "그 당당한 용기 덕분에 어두운"
+        ],
+        [
+         9.42,
+         "땅에 복음의 빛이 비추었답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 리빙스턴처럼 자유분방한 에너지와 멋진 용기를 보여준 렘넌트가 있어요.",
+       "audio": "audio/01-4a.mp3",
+       "dur": 6.3,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 리빙스턴처럼"
+        ],
+        [
+         1.73,
+         "자유분방한 에너지와 멋진"
+        ],
+        [
+         3.57,
+         "용기를 보여준 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "리빙스턴의 용기 망대 상, 1학년 허은우! 은우의 당당한 용기가 세상을 개척하는 복음의 힘으로 자라나길 축복합니다.",
+       "audio": "audio/01-4b.mp3",
+       "dur": 8.77,
+       "cues": [
+        [
+         0.15,
+         "리빙스턴의 용기 망대 상,"
+        ],
+        [
+         1.67,
+         "1학년 허은우!"
+        ],
+        [
+         3.12,
+         "은우의 당당한 용기가"
+        ],
+        [
+         4.74,
+         "세상을 개척하는 복음의"
+        ],
+        [
+         6.08,
+         "힘으로 자라나길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”를 세워가는 한 해 동안, 두려움 없이 미지의 세계를 개척했던 리빙스턴처럼 자유분방하고 생기발랄한 에너지와 멋진 용기를 보여주었기에 이 상을 줍니다. 은우의 당당한 용기가 세상을 개척하는 복음의 힘으로 자라날 것을 믿고 축복합니다."
+  },
+  {
+   "id": "02",
+   "name": "박연우",
+   "grade": "1학년",
+   "award": "록펠러의 성실 망대 상",
+   "hero": "존 록펠러",
+   "heroEn": "John D. Rockefeller",
+   "bgm": "audio/bgm-take-my-life.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/02-1.webp",
+     "particle": "dust",
+     "icon": "notebook",
+     "imagePrompt": "A neat young man in a simple 1850s suit walking along a quiet American harbor town street at dawn, holding a small red notebook close to his chest, soft morning light. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "작은 수첩 하나로 날마다 성실을 쌓아 올린 사람, 록펠러를 아시나요?",
+       "audio": "audio/02-1.mp3",
+       "dur": 5.49,
+       "cues": [
+        [
+         0.15,
+         "작은 수첩 하나로 날마다 성실을"
+        ],
+        [
+         2.19,
+         "쌓아 올린 사람, 록펠러를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/02-2.webp",
+     "particle": "ember",
+     "icon": "quill",
+     "imagePrompt": "The same young clerk sitting at a tall wooden desk by a window at dusk, carefully writing in a small ledger by candlelight, tidy stacks of coins and an inkwell on the desk. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "열여섯 살에 첫 직장을 얻은 록펠러는 작은 수첩에 들어온 돈과 쓴 돈을 하나도 빠짐없이 적었어요. 아무리 작은 일도 대충 넘기지 않고, 날마다 꼼꼼하게 자기 일을 해냈죠.",
+       "audio": "audio/02-2.mp3",
+       "dur": 13.54,
+       "cues": [
+        [
+         0.15,
+         "열여섯 살에 첫 직장을 얻은"
+        ],
+        [
+         2.21,
+         "록펠러는 작은 수첩에 들어온 돈과"
+        ],
+        [
+         4.81,
+         "쓴 돈을 하나도 빠짐없이 적었어요."
+        ],
+        [
+         7.91,
+         "아무리 작은 일도 대충 넘기지 않고,"
+        ],
+        [
+         10.61,
+         "날마다 꼼꼼하게 자기 일을 해냈죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/02-3.webp",
+     "particle": "petal",
+     "icon": "coin",
+     "imagePrompt": "A bright spring hillside with a newly built school and hospital, happy children running toward the doors, the grown man in a dark suit and hat watching kindly from under a blossoming tree. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "어머니에게 배운 십일조의 습관도 평생 소중히 지켰답니다. 모든 것은 하나님이 맡겨 주신 것이라 믿었기에, 그는 학교를 세우고 병을 고치는 일에 아낌없이 나누었어요.",
+       "audio": "audio/02-3.mp3",
+       "dur": 12.57,
+       "cues": [
+        [
+         0.15,
+         "어머니에게 배운 십일조의"
+        ],
+        [
+         1.79,
+         "습관도 평생 소중히 지켰답니다."
+        ],
+        [
+         4.39,
+         "모든 것은 하나님이 맡겨"
+        ],
+        [
+         6.15,
+         "주신 것이라 믿었기에,"
+        ],
+        [
+         7.73,
+         "그는 학교를 세우고 병을 고치는"
+        ],
+        [
+         10.35,
+         "일에 아낌없이 나누었어요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 록펠러처럼 차분하고 꼼꼼하게 자기 일을 잘 챙긴 렘넌트가 있어요.",
+       "audio": "audio/02-4a.mp3",
+       "dur": 6.06,
+       "cues": [
+        [
+         0.15,
+         "올 한 해,"
+        ],
+        [
+         0.95,
+         "록펠러처럼 차분하고 꼼꼼하게"
+        ],
+        [
+         3.31,
+         "자기 일을 잘 챙긴 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "록펠러의 성실 망대 상, 1학년 박연우! 연우의 바른 습관이 세상을 살리는 서밋의 밑거름이 되길 축복합니다.",
+       "audio": "audio/02-4b.mp3",
+       "dur": 8.69,
+       "cues": [
+        [
+         0.15,
+         "록펠러의 성실 망대 상,"
+        ],
+        [
+         1.87,
+         "1학년 박연우!"
+        ],
+        [
+         3.42,
+         "연우의 바른 습관이 세상을 살리는"
+        ],
+        [
+         5.88,
+         "서밋의 밑거름이 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 언약 속에서, 어릴 때부터 철저한 습관과 성실함으로 세상을 섬겼던 록펠러처럼 차분하고 꼼꼼하게 자신의 일을 잘 챙겼기에 이 상을 줍니다. 연우의 바른 습관이 세상을 살리는 서밋의 밑거름이 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "03",
+   "name": "배온새",
+   "grade": "1학년",
+   "award": "미켈란젤로의 개성 망대 상",
+   "hero": "미켈란젤로",
+   "heroEn": "Michelangelo",
+   "bgm": "audio/bgm-beauty-of-the-earth.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/03-1.webp",
+     "particle": "dust",
+     "icon": "chisel",
+     "imagePrompt": "A Renaissance sculptor with a dark beard and linen smock standing before an enormous uncut block of white marble in a sunlit Florentine workshop, marble dust floating in the light. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "차가운 돌덩이 속에서 살아 있는 듯한 사람을 꺼낸 예술가, 미켈란젤로를 아시나요?",
+       "audio": "audio/03-1.mp3",
+       "dur": 6.56,
+       "cues": [
+        [
+         0.15,
+         "차가운 돌덩이 속에서 살아"
+        ],
+        [
+         1.83,
+         "있는 듯한 사람을 꺼낸 예술가,"
+        ],
+        [
+         4.23,
+         "미켈란젤로를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/03-2.webp",
+     "particle": "dust",
+     "icon": "brush",
+     "imagePrompt": "The same artist high on wooden scaffolding beneath a vast vaulted chapel ceiling, painting swirling clouds, light and stars in glowing fresco colors, brushes and paint pots around him. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "미켈란젤로는 오래 버려져 있던 커다란 대리석으로 용감한 다윗을 조각했어요. 높은 천장 아래에서는 사 년 동안 고개를 들고, 하나님이 세상을 만드신 이야기를 그림으로 가득 채웠죠.",
+       "audio": "audio/03-2.mp3",
+       "dur": 13.45,
+       "cues": [
+        [
+         0.15,
+         "미켈란젤로는 오래 버려져"
+        ],
+        [
+         1.93,
+         "있던 커다란 대리석으로"
+        ],
+        [
+         3.49,
+         "용감한 다윗을 조각했어요."
+        ],
+        [
+         5.75,
+         "높은 천장 아래에서는"
+        ],
+        [
+         7.37,
+         "사 년 동안 고개를 들고,"
+        ],
+        [
+         9.09,
+         "하나님이 세상을 만드신"
+        ],
+        [
+         10.59,
+         "이야기를 그림으로 가득 채웠죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/03-3.webp",
+     "particle": "star",
+     "icon": "star",
+     "imagePrompt": "The artist in a quiet workshop at night with his open hands lifted in thanks, warm light from above falling on a finished robed marble shepherd figure holding a sling, stars in the window. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "그는 자신의 재주가 하나님이 주신 선물이라고 믿었어요. 그래서 남들과 똑같이 하기보다, 자신만의 눈과 손으로 세상에 하나뿐인 작품을 만들었답니다.",
+       "audio": "audio/03-3.mp3",
+       "dur": 11.66,
+       "cues": [
+        [
+         0.15,
+         "그는 자신의 재주가 하나님이"
+        ],
+        [
+         2.11,
+         "주신 선물이라고 믿었어요."
+        ],
+        [
+         4.29,
+         "그래서 남들과 똑같이 하기보다,"
+        ],
+        [
+         6.75,
+         "자신만의 눈과 손으로 세상에"
+        ],
+        [
+         8.77,
+         "하나뿐인 작품을 만들었답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 미켈란젤로처럼 뛰어난 손재주와 자신만의 멋진 개성을 보여준 렘넌트가 있어요.",
+       "audio": "audio/03-4a.mp3",
+       "dur": 7.36,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 미켈란젤로처럼"
+        ],
+        [
+         2.11,
+         "뛰어난 손재주와 자신만의 멋진"
+        ],
+        [
+         4.39,
+         "개성을 보여준 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "미켈란젤로의 개성 망대 상, 1학년 배온새! 온새만의 특별한 재능이 복음의 문화를 창조하는 귀한 도구로 쓰임 받길 축복합니다.",
+       "audio": "audio/03-4b.mp3",
+       "dur": 10.37,
+       "cues": [
+        [
+         0.15,
+         "미켈란젤로의 개성 망대 상,"
+        ],
+        [
+         2.23,
+         "1학년 배온새!"
+        ],
+        [
+         3.9,
+         "온새만의 특별한 재능이"
+        ],
+        [
+         5.7,
+         "복음의 문화를 창조하는 귀한"
+        ],
+        [
+         7.56,
+         "도구로 쓰임 받길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 언약을 붙잡고, 독창적인 손재주로 위대한 작품을 남긴 미켈란젤로처럼 뛰어난 손재주와 자신만의 멋진 개성을 보여주었기에 이 상을 줍니다. 온새만의 특별한 재능이 복음의 문화를 창조하는 귀한 도구로 쓰임 받을 것을 믿고 축복합니다."
+  },
+  {
+   "id": "04",
+   "name": "박소연",
+   "grade": "6학년",
+   "award": "루이스의 독서 망대 상",
+   "hero": "C.S. 루이스",
+   "heroEn": "C. S. Lewis",
+   "bgm": "audio/bgm-be-thou-my-vision.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/04-1.webp",
+     "particle": "snow",
+     "icon": "key",
+     "imagePrompt": "An old carved wooden wardrobe standing open in a dim room, cool light and snowflakes drifting out, a snowy forest with a single glowing lamppost visible inside. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "옷장 문을 열면 신비한 나라가 펼쳐지는 이야기, 나니아 연대기를 쓴 작가 루이스를 아시나요?",
+       "audio": "audio/04-1.mp3",
+       "dur": 6.96,
+       "cues": [
+        [
+         0.15,
+         "옷장 문을 열면 신비한 나라가"
+        ],
+        [
+         2.07,
+         "펼쳐지는 이야기, 나니아 연대기를"
+        ],
+        [
+         4.71,
+         "쓴 작가 루이스를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/04-2.webp",
+     "particle": "dust",
+     "icon": "book",
+     "imagePrompt": "A young boy in an early 1900s sweater curled up reading in a window seat on a rainy day, towering shelves and stacks of books all around, warm lamp light against the blue rain. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "루이스는 어릴 때부터 책이 가득한 집에서 자랐어요. 비 오는 날이면 방마다 쌓인 책을 읽고 또 읽으며, 마음속에 넓고 깊은 생각의 세계를 키워 갔죠.",
+       "audio": "audio/04-2.mp3",
+       "dur": 11.32,
+       "cues": [
+        [
+         0.15,
+         "루이스는 어릴 때부터 책이"
+        ],
+        [
+         1.71,
+         "가득한 집에서 자랐어요."
+        ],
+        [
+         3.71,
+         "비 오는 날이면 방마다 쌓인 책을"
+        ],
+        [
+         6.13,
+         "읽고 또 읽으며, 마음속에 넓고"
+        ],
+        [
+         8.51,
+         "깊은 생각의 세계를 키워 갔죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/04-3.webp",
+     "particle": "page",
+     "icon": "lantern",
+     "imagePrompt": "A kind professor in a tweed jacket writing at a desk in a cozy study by a fireplace, glowing pages lifting from the book and turning into small lights that fly out the window over a sleeping town. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "어른이 되어 하나님을 만난 루이스는, 책으로 키운 지혜를 복음을 전하는 데 사용했어요. 그의 따뜻한 이야기를 읽고 지금도 많은 사람이 하나님의 사랑을 만난답니다.",
+       "audio": "audio/04-3.mp3",
+       "dur": 12.12,
+       "cues": [
+        [
+         0.15,
+         "어른이 되어 하나님을 만난"
+        ],
+        [
+         2.09,
+         "루이스는, 책으로 키운 지혜를"
+        ],
+        [
+         4.07,
+         "복음을 전하는 데 사용했어요."
+        ],
+        [
+         6.47,
+         "그의 따뜻한 이야기를"
+        ],
+        [
+         7.97,
+         "읽고 지금도 많은 사람이"
+        ],
+        [
+         9.77,
+         "하나님의 사랑을 만난답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 루이스처럼 책과 함께 하루를 시작하며 차분히 생각을 키워 온 렘넌트가 있어요.",
+       "audio": "audio/04-4a.mp3",
+       "dur": 7.13,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 루이스처럼 책과"
+        ],
+        [
+         2.21,
+         "함께 하루를 시작하며 차분히"
+        ],
+        [
+         4.23,
+         "생각을 키워 온 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "루이스의 독서 망대 상, 6학년 박소연! 소연이의 깊은 지혜가 세상을 밝히는 따뜻한 빛이 되길 축복합니다.",
+       "audio": "audio/04-4b.mp3",
+       "dur": 8.37,
+       "cues": [
+        [
+         0.15,
+         "루이스의 독서 망대 상,"
+        ],
+        [
+         1.71,
+         "6학년 박소연!"
+        ],
+        [
+         3.18,
+         "소연이의 깊은 지혜가 세상을 밝히는"
+        ],
+        [
+         5.8,
+         "따뜻한 빛이 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”를 세워가는 한 해 동안, 깊은 독서와 사색으로 복음의 지혜를 전했던 C.S. 루이스처럼 누구보다 책과 함께 하루를 시작하며 차분히 생각을 키워왔기에 이 상을 줍니다. 소연이의 깊은 지혜가 세상을 밝히는 따뜻한 빛이 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "05",
+   "name": "마한아",
+   "grade": "6학년",
+   "award": "바흐의 찬양 망대 상",
+   "hero": "요한 세바스찬 바흐",
+   "heroEn": "Johann Sebastian Bach",
+   "bgm": "audio/bgm-jesu-joy.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/05-1.webp",
+     "particle": "ember",
+     "icon": "quill",
+     "imagePrompt": "A Baroque composer in a white curled wig and deep blue coat writing music with a quill at a candlelit desk, sheets of music around him, warm golden glow. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "모든 악보의 끝에 ‘오직 하나님께 영광’이라 적었던 사람, 음악의 아버지 바흐를 아시나요?",
+       "audio": "audio/05-1.mp3",
+       "dur": 7.11,
+       "cues": [
+        [
+         0.15,
+         "모든 악보의 끝에 ‘오직"
+        ],
+        [
+         1.65,
+         "하나님께 영광’이라 적었던 사람,"
+        ],
+        [
+         4.33,
+         "음악의 아버지 바흐를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/05-2.webp",
+     "particle": "note",
+     "icon": "note",
+     "imagePrompt": "The same composer playing a harpsichord in a cozy 18th-century room while his family listens, ribbons of golden musical notes drifting through an open window over the town. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "바흐는 평생 천 곡이 넘는 아름다운 음악을 만들었어요. 힘든 날에도, 기쁜 날에도 그의 손끝에서 태어난 선율은 수많은 사람의 마음을 따뜻하게 위로했답니다.",
+       "audio": "audio/05-2.mp3",
+       "dur": 12.21,
+       "cues": [
+        [
+         0.15,
+         "바흐는 평생 천 곡이 넘는"
+        ],
+        [
+         1.99,
+         "아름다운 음악을 만들었어요."
+        ],
+        [
+         4.19,
+         "힘든 날에도,"
+        ],
+        [
+         5.35,
+         "기쁜 날에도 그의 손끝에서"
+        ],
+        [
+         7.27,
+         "태어난 선율은 수많은 사람의"
+        ],
+        [
+         9.25,
+         "마음을 따뜻하게 위로했답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/05-3.webp",
+     "particle": "note",
+     "icon": "violin",
+     "imagePrompt": "The composer at a grand pipe organ inside a tall church, colored light streaming from stained glass windows, golden notes rising up toward the light. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "바흐에게 음악은 단순한 노래가 아니었어요. 하나님이 주신 귀한 달란트로 하나님을 기쁘시게 하는 최고의 찬양이었죠. 그래서 그는 언제나 모든 영광을 하나님께 올려드렸어요.",
+       "audio": "audio/05-3.mp3",
+       "dur": 12.55,
+       "cues": [
+        [
+         0.15,
+         "바흐에게 음악은 단순한"
+        ],
+        [
+         1.45,
+         "노래가 아니었어요."
+        ],
+        [
+         3.14,
+         "하나님이 주신 귀한"
+        ],
+        [
+         4.4,
+         "달란트로 하나님을 기쁘시게"
+        ],
+        [
+         6.24,
+         "하는 최고의 찬양이었죠."
+        ],
+        [
+         8.53,
+         "그래서 그는 언제나 모든"
+        ],
+        [
+         9.93,
+         "영광을 하나님께 올려드렸어요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 바흐처럼 바이올린 연주로 예배에 아름다움을 더하고 기쁨을 나눈 렘넌트가 있어요.",
+       "audio": "audio/05-4a.mp3",
+       "dur": 7.3,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 바흐처럼 바이올린"
+        ],
+        [
+         2.55,
+         "연주로 예배에 아름다움을 더하고"
+        ],
+        [
+         4.91,
+         "기쁨을 나눈 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "바흐의 찬양 망대 상, 6학년 마한아! 한아의 아름다운 선율이 현장을 치유하고 살리는 찬양이 되길 축복합니다.",
+       "audio": "audio/05-4b.mp3",
+       "dur": 8.57,
+       "cues": [
+        [
+         0.15,
+         "바흐의 찬양 망대 상, 6학년 마한아!"
+        ],
+        [
+         3.16,
+         "한아의 아름다운 선율이"
+        ],
+        [
+         4.84,
+         "현장을 치유하고 살리는"
+        ],
+        [
+         6.46,
+         "찬양이 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”의 주역으로서, ‘오직 하나님께 영광’을 노래한 바흐처럼 바이올린 연주로 예배에 아름다움을 더하고 기쁨을 나누었기에 이 상을 줍니다. 한아의 아름다운 선율이 현장을 치유하고 살리는 찬양이 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "06",
+   "name": "유준희",
+   "grade": "6학년",
+   "award": "워너메이커의 꾸준함 망대 상",
+   "hero": "존 워너메이커",
+   "heroEn": "John Wanamaker",
+   "bgm": "audio/bgm-jesus-loves-me.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/06-1.webp",
+     "particle": "snow",
+     "icon": "letter",
+     "imagePrompt": "A gentleman in a dark overcoat and top hat stepping toward a steam train at a softly lit 1890s station in light snow, a Bible under his arm, glowing windows. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "장관이 되어서도 주일학교 선생님의 자리를 지켰던 사람, 백화점의 왕 워너메이커를 아시나요?",
+       "audio": "audio/06-1.mp3",
+       "dur": 7.44,
+       "cues": [
+        [
+         0.15,
+         "장관이 되어서도 주일학교"
+        ],
+        [
+         1.91,
+         "선생님의 자리를 지켰던 사람,"
+        ],
+        [
+         4.23,
+         "백화점의 왕 워너메이커를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/06-2.webp",
+     "particle": "dust",
+     "icon": "brick",
+     "imagePrompt": "A hardworking boy carrying bricks in a sunny brickyard, and in the distance rising above the rooftops a grand department store with many shining windows. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "벽돌 만드는 집의 아들로 태어난 워너메이커는 어린 시절부터 부지런히 일했어요. 훗날 커다란 백화점의 주인이 되었지만, 맡은 일을 대하는 성실한 마음은 변하지 않았죠.",
+       "audio": "audio/06-2.mp3",
+       "dur": 12.65,
+       "cues": [
+        [
+         0.15,
+         "벽돌 만드는 집의 아들로"
+        ],
+        [
+         1.71,
+         "태어난 워너메이커는 어린"
+        ],
+        [
+         3.67,
+         "시절부터 부지런히 일했어요."
+        ],
+        [
+         5.99,
+         "훗날 커다란 백화점의 주인이"
+        ],
+        [
+         8.05,
+         "되었지만, 맡은 일을 대하는"
+        ],
+        [
+         10.23,
+         "성실한 마음은 변하지 않았죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/06-3.webp",
+     "particle": "petal",
+     "icon": "book",
+     "imagePrompt": "An older gentleman with white hair sitting among a circle of attentive children in a bright wooden Sunday school room, an open Bible on his lap, blossoms outside the window. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "나라의 우편을 책임지는 장관이 되었을 때도, 그는 주일이면 고향으로 돌아와 아이들에게 말씀을 가르쳤어요. 육십 년이 넘도록 묵묵히 지킨 그 자리가 많은 사람을 세웠답니다.",
+       "audio": "audio/06-3.mp3",
+       "dur": 13.21,
+       "cues": [
+        [
+         0.15,
+         "나라의 우편을 책임지는"
+        ],
+        [
+         1.67,
+         "장관이 되었을 때도,"
+        ],
+        [
+         3.37,
+         "그는 주일이면 고향으로 돌아와"
+        ],
+        [
+         5.73,
+         "아이들에게 말씀을 가르쳤어요."
+        ],
+        [
+         8.4,
+         "육십 년이 넘도록 묵묵히 지킨 그"
+        ],
+        [
+         10.54,
+         "자리가 많은 사람을 세웠답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 워너메이커처럼 조용하고 차분하게 자신의 자리를 지키며 꾸준히 성장한 렘넌트가 있어요.",
+       "audio": "audio/06-4a.mp3",
+       "dur": 7.64,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 워너메이커처럼 조용하고"
+        ],
+        [
+         2.87,
+         "차분하게 자신의 자리를 지키며"
+        ],
+        [
+         5.11,
+         "꾸준히 성장한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "워너메이커의 꾸준함 망대 상, 6학년 유준희! 준희의 한결같음이 세상을 지탱하는 든든한 믿음으로 세워지길 축복합니다.",
+       "audio": "audio/06-4b.mp3",
+       "dur": 9.81,
+       "cues": [
+        [
+         0.15,
+         "워너메이커의 꾸준함 망대 상,"
+        ],
+        [
+         2.49,
+         "6학년 유준희!"
+        ],
+        [
+         4.18,
+         "준희의 한결같음이 세상을"
+        ],
+        [
+         6.14,
+         "지탱하는 든든한 믿음으로"
+        ],
+        [
+         7.86,
+         "세워지길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 여정 속에서, 평생 변함없이 예배와 맡은 자리를 지킨 존 워너메이커처럼 조용하고 차분하게 자신만의 꾸준한 성장을 보여주었기에 이 상을 줍니다. 준희의 한결같음이 세상을 지탱하는 든든한 믿음으로 세워질 것을 믿고 축복합니다."
+  },
+  {
+   "id": "07",
+   "name": "김예준",
+   "grade": "6학년",
+   "award": "링컨의 듬직한 망대 상",
+   "hero": "아브라함 링컨",
+   "heroEn": "Abraham Lincoln",
+   "bgm": "audio/bgm-mighty-fortress.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/07-1.webp",
+     "particle": "leaf",
+     "icon": "hat",
+     "imagePrompt": "A tall man with a dark beard, black coat and stovepipe hat telling a funny story to laughing townspeople under a big autumn tree, warm golden leaves. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "재미있는 이야기로 사람들을 웃게 하면서도, 나라의 아픔을 품었던 대통령 링컨을 아시나요?",
+       "audio": "audio/07-1.mp3",
+       "dur": 6.9,
+       "cues": [
+        [
+         0.15,
+         "재미있는 이야기로 사람들을"
+        ],
+        [
+         2.05,
+         "웃게 하면서도, 나라의 아픔을"
+        ],
+        [
+         4.15,
+         "품었던 대통령 링컨을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/07-2.webp",
+     "particle": "firefly",
+     "icon": "book",
+     "imagePrompt": "A lanky boy reading a borrowed book by firelight outside a small log cabin at dusk, a long path winding through the woods behind him, fireflies glowing. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "통나무집에서 자란 링컨은 책을 빌리려고 먼 길도 마다하지 않았어요. 농담을 좋아하던 유쾌한 소년은 책을 읽고 사람들의 이야기에 귀 기울이며, 생각이 깊은 어른으로 자랐죠.",
+       "audio": "audio/07-2.mp3",
+       "dur": 13.48,
+       "cues": [
+        [
+         0.15,
+         "통나무집에서 자란 링컨은"
+        ],
+        [
+         1.99,
+         "책을 빌리려고 먼 길도"
+        ],
+        [
+         3.57,
+         "마다하지 않았어요."
+        ],
+        [
+         5.42,
+         "농담을 좋아하던 유쾌한"
+        ],
+        [
+         7.12,
+         "소년은 책을 읽고 사람들의"
+        ],
+        [
+         8.88,
+         "이야기에 귀 기울이며,"
+        ],
+        [
+         10.92,
+         "생각이 깊은 어른으로 자랐죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/07-3.webp",
+     "particle": "star",
+     "icon": "dove",
+     "imagePrompt": "The tall bearded president in a black coat praying quietly by a window at dawn, white doves flying over a wide field where people of different backgrounds join hands in the sunrise. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "대통령이 된 링컨은 어려운 순간마다 하나님께 기도했어요. 모든 사람이 소중하다는 믿음으로 노예로 고통받던 사람들에게 자유를 선포하고, 나누어진 나라를 하나로 품었답니다.",
+       "audio": "audio/07-3.mp3",
+       "dur": 13.39,
+       "cues": [
+        [
+         0.15,
+         "대통령이 된 링컨은 어려운"
+        ],
+        [
+         2.07,
+         "순간마다 하나님께 기도했어요."
+        ],
+        [
+         4.55,
+         "모든 사람이 소중하다는"
+        ],
+        [
+         6.21,
+         "믿음으로 노예로 고통받던"
+        ],
+        [
+         8.05,
+         "사람들에게 자유를 선포하고,"
+        ],
+        [
+         10.39,
+         "나누어진 나라를 하나로 품었답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 링컨처럼 유쾌하면서도 한층 더 생각 깊고 의젓해진 렘넌트가 있어요.",
+       "audio": "audio/07-4a.mp3",
+       "dur": 6.45,
+       "cues": [
+        [
+         0.15,
+         "올 한 해,"
+        ],
+        [
+         0.85,
+         "링컨처럼 유쾌하면서도 한층 더 생각"
+        ],
+        [
+         3.59,
+         "깊고 의젓해진 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "링컨의 듬직한 망대 상, 6학년 김예준! 예준이가 시대를 품는 큰 지도자로 자라나길 축복합니다.",
+       "audio": "audio/07-4b.mp3",
+       "dur": 7.73,
+       "cues": [
+        [
+         0.15,
+         "링컨의 듬직한 망대 상,"
+        ],
+        [
+         1.97,
+         "6학년 김예준!"
+        ],
+        [
+         3.58,
+         "예준이가 시대를 품는 큰"
+        ],
+        [
+         5.2,
+         "지도자로 자라나길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 시간표 속에서, 유머와 따뜻한 마음으로 성장해 나라를 이끈 링컨처럼 장난기 가득한 모습에서 한층 더 생각 깊고 의젓한 듬직함을 보여주었기에 이 상을 줍니다. 예준이가 시대를 품는 큰 지도자로 자라날 것을 믿고 축복합니다."
+  },
+  {
+   "id": "08",
+   "name": "마한빈",
+   "grade": "2학년",
+   "award": "밀레의 묵상 망대 상",
+   "hero": "장 프랑수아 밀레",
+   "heroEn": "Jean-François Millet",
+   "bgm": "audio/bgm-sweet-hour.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/08-1.webp",
+     "particle": "dust",
+     "icon": "bell",
+     "imagePrompt": "A painter with a beard and wide straw hat standing at an easel in a golden wheat field at sunset, a small village church with a bell tower on the horizon. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "들판의 저녁 종소리와 기도하는 부부를 그림에 담은 화가, 밀레를 아시나요?",
+       "audio": "audio/08-1.mp3",
+       "dur": 5.6,
+       "cues": [
+        [
+         0.15,
+         "들판의 저녁 종소리와 기도하는"
+        ],
+        [
+         2.27,
+         "부부를 그림에 담은 화가,"
+        ],
+        [
+         3.93,
+         "밀레를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/08-2.webp",
+     "particle": "petal",
+     "icon": "brush",
+     "imagePrompt": "A 19th-century French farm in soft daylight, a farmer sowing seed and women gathering grain, the painter sketching them from under a tree. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "농부의 아들로 태어난 밀레는 밭에서 일하며 틈이 날 때마다 그림을 그렸어요. 화려한 궁전 대신, 씨 뿌리는 사람과 이삭 줍는 사람을 정성껏 화폭에 담았죠.",
+       "audio": "audio/08-2.mp3",
+       "dur": 12.11,
+       "cues": [
+        [
+         0.15,
+         "농부의 아들로 태어난"
+        ],
+        [
+         1.69,
+         "밀레는 밭에서 일하며 틈이"
+        ],
+        [
+         3.75,
+         "날 때마다 그림을 그렸어요."
+        ],
+        [
+         5.9,
+         "화려한 궁전 대신,"
+        ],
+        [
+         7.42,
+         "씨 뿌리는 사람과 이삭 줍는"
+        ],
+        [
+         9.38,
+         "사람을 정성껏 화폭에 담았죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/08-3.webp",
+     "particle": "firefly",
+     "icon": "pray",
+     "imagePrompt": "A farming couple standing in a quiet field at dusk with heads bowed in prayer, a basket and garden fork beside them, distant church steeple and glowing evening sky, original composition. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "어느 날 밀레는 어린 시절의 할머니를 떠올렸어요. 저녁 종이 울리면 일손을 멈추고 기도하게 하셨던 할머니! 그 기억이 온 세계가 사랑하는 그림, ‘만종’이 되었답니다.",
+       "audio": "audio/08-3.mp3",
+       "dur": 12,
+       "cues": [
+        [
+         0.15,
+         "어느 날 밀레는 어린 시절의"
+        ],
+        [
+         1.61,
+         "할머니를 떠올렸어요."
+        ],
+        [
+         3.57,
+         "저녁 종이 울리면 일손을"
+        ],
+        [
+         5.11,
+         "멈추고 기도하게 하셨던 할머니!"
+        ],
+        [
+         7.93,
+         "그 기억이 온 세계가 사랑하는 그림,"
+        ],
+        [
+         10.23,
+         "‘만종’이 되었답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 밀레처럼 그림 그리기를 사랑하고 기도수첩으로 말씀을 차분히 묵상한 렘넌트가 있어요.",
+       "audio": "audio/08-4a.mp3",
+       "dur": 7.59,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 밀레처럼 그림 그리기를"
+        ],
+        [
+         2.73,
+         "사랑하고 기도수첩으로 말씀을"
+        ],
+        [
+         5.07,
+         "차분히 묵상한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "밀레의 묵상 망대 상, 2학년 마한빈! 한빈이의 고운 믿음과 예술이 세상을 위로하는 아름다운 작품이 되길 축복합니다.",
+       "audio": "audio/08-4b.mp3",
+       "dur": 9.54,
+       "cues": [
+        [
+         0.15,
+         "밀레의 묵상 망대 상, 2학년 마한빈!"
+        ],
+        [
+         3.38,
+         "한빈이의 고운 믿음과 예술이"
+        ],
+        [
+         5.62,
+         "세상을 위로하는 아름다운"
+        ],
+        [
+         7.42,
+         "작품이 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”를 세워가는 한 해 동안, 일상 속 기도를 화폭에 담았던 화가 밀레처럼 그림 그리기를 사랑하고 기도수첩으로 말씀을 차분히 묵상하였기에 이 상을 줍니다. 한빈이의 고운 믿음과 예술이 세상을 위로하는 아름다운 작품이 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "09",
+   "name": "박사랑",
+   "grade": "2학년",
+   "award": "크로스비의 워십 망대 상",
+   "hero": "패니 크로스비",
+   "heroEn": "Fanny Crosby",
+   "bgm": "audio/bgm-blessed-assurance.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/09-1.webp",
+     "particle": "petal",
+     "icon": "flower",
+     "imagePrompt": "A gentle 19th-century woman with dark hair in a bun, small round dark glasses and a rose dress, smiling with her face lifted to the sun in a flower garden, petals floating. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "앞을 볼 수 없었지만 누구보다 밝은 찬양을 노래한 사람, 패니 크로스비를 아시나요?",
+       "audio": "audio/09-1.mp3",
+       "dur": 6.43,
+       "cues": [
+        [
+         0.15,
+         "앞을 볼 수 없었지만 누구보다"
+        ],
+        [
+         1.89,
+         "밝은 찬양을 노래한 사람,"
+        ],
+        [
+         4.19,
+         "패니 크로스비를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/09-2.webp",
+     "particle": "petal",
+     "icon": "book",
+     "imagePrompt": "A little girl with closed eyes sitting on her grandmother's lap on a porch, listening to the Bible being read, roses climbing around them, warm afternoon light. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "크로스비는 아주 어릴 때 시력을 잃었어요. 하지만 슬퍼하는 대신 성경 말씀을 마음에 가득 외우고, 아름다운 시를 지으며 하루하루를 기쁨으로 채워 갔죠.",
+       "audio": "audio/09-2.mp3",
+       "dur": 11.43,
+       "cues": [
+        [
+         0.15,
+         "크로스비는 아주 어릴"
+        ],
+        [
+         1.25,
+         "때 시력을 잃었어요."
+        ],
+        [
+         2.9,
+         "하지만 슬퍼하는 대신 성경"
+        ],
+        [
+         4.62,
+         "말씀을 마음에 가득 외우고,"
+        ],
+        [
+         7.08,
+         "아름다운 시를 지으며"
+        ],
+        [
+         8.82,
+         "하루하루를 기쁨으로 채워 갔죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/09-3.webp",
+     "particle": "note",
+     "icon": "note",
+     "imagePrompt": "The same woman in a rose dress singing beside a small piano in a church, streams of musical notes and flower petals flowing out over people of many nations. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "그 시들은 노래가 되어, 팔천 곡이 넘는 찬송으로 태어났어요. ‘예수로 나의 구주 삼고’도 크로스비가 지은 찬송이랍니다. 하나님을 향한 순수한 기쁨이 온 세상에 울려 퍼졌어요.",
+       "audio": "audio/09-3.mp3",
+       "dur": 13.07,
+       "cues": [
+        [
+         0.15,
+         "그 시들은 노래가 되어, 팔천"
+        ],
+        [
+         1.89,
+         "곡이 넘는 찬송으로 태어났어요."
+        ],
+        [
+         4.6,
+         "‘예수로 나의 구주 삼고’도"
+        ],
+        [
+         6.24,
+         "크로스비가 지은 찬송이랍니다."
+        ],
+        [
+         8.75,
+         "하나님을 향한 순수한 기쁨이"
+        ],
+        [
+         10.75,
+         "온 세상에 울려 퍼졌어요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 크로스비처럼 예쁜 손재주와 워십으로 하나님을 찬양한 렘넌트가 있어요.",
+       "audio": "audio/09-4a.mp3",
+       "dur": 6.75,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 크로스비처럼 예쁜"
+        ],
+        [
+         2.45,
+         "손재주와 워십으로 하나님을"
+        ],
+        [
+         4.61,
+         "찬양한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "크로스비의 워십 망대 상, 2학년 박사랑! 사랑이의 예쁜 달란트가 주님을 기쁘시게 하는 축복의 통로가 되길 축복합니다.",
+       "audio": "audio/09-4b.mp3",
+       "dur": 9.84,
+       "cues": [
+        [
+         0.15,
+         "크로스비의 워십 망대 상,"
+        ],
+        [
+         1.79,
+         "2학년 박사랑!"
+        ],
+        [
+         3.38,
+         "사랑이의 예쁜 달란트가"
+        ],
+        [
+         5.26,
+         "주님을 기쁘시게 하는 축복의"
+        ],
+        [
+         7.44,
+         "통로가 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”의 주역으로서, 순수한 기쁨으로 수많은 찬양을 드렸던 패니 크로스비처럼 조곤조곤 생각을 나누고 뛰어난 손재주와 워십으로 하나님을 찬양하였기에 이 상을 줍니다. 사랑이의 예쁜 달란트가 주님을 기쁘시게 하는 축복의 통로가 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "10",
+   "name": "유호진",
+   "grade": "2학년",
+   "award": "파스칼의 사고력 망대 상",
+   "hero": "블레즈 파스칼",
+   "heroEn": "Blaise Pascal",
+   "bgm": "audio/bgm-joyful-joyful.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/10-1.webp",
+     "particle": "star",
+     "icon": "gear",
+     "imagePrompt": "A curious young man with shoulder-length dark hair and a 17th-century teal coat holding up a small brass machine with dials, geometric shapes and stars twinkling around him. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "열아홉 살에 세상을 깜짝 놀라게 한 계산기를 만든 천재, 파스칼을 아시나요?",
+       "audio": "audio/10-1.mp3",
+       "dur": 6.13,
+       "cues": [
+        [
+         0.15,
+         "열아홉 살에 세상을 깜짝"
+        ],
+        [
+         1.77,
+         "놀라게 한 계산기를 만든 천재,"
+        ],
+        [
+         4.31,
+         "파스칼을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/10-2.webp",
+     "particle": "dust",
+     "icon": "gear",
+     "imagePrompt": "A 17th-century French study in daylight, the young inventor assembling brass gears into a calculating box at a workbench while his father sits among piles of papers and smiles. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "파스칼은 궁금한 것이 생기면 끝까지 파고드는 소년이었어요. 세금 계산으로 바쁜 아버지를 돕고 싶어서, 톱니바퀴가 빙글빙글 돌아가는 계산기를 만들어 냈죠.",
+       "audio": "audio/10-2.mp3",
+       "dur": 12.03,
+       "cues": [
+        [
+         0.15,
+         "파스칼은 궁금한 것이 생기면"
+        ],
+        [
+         2.15,
+         "끝까지 파고드는 소년이었어요."
+        ],
+        [
+         4.61,
+         "세금 계산으로 바쁜 아버지를"
+        ],
+        [
+         6.61,
+         "돕고 싶어서, 톱니바퀴가 빙글빙글"
+        ],
+        [
+         9.33,
+         "돌아가는 계산기를 만들어 냈죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/10-3.webp",
+     "particle": "ember",
+     "icon": "letter",
+     "imagePrompt": "Night in a small room, the young man writing on a parchment with radiant warm light filling the room like gentle fire, his long coat hanging nearby with a needle and thread. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "어느 날 밤 하나님을 깊이 만난 파스칼은, 그 기쁨을 종이에 적어 옷 속에 꿰매어 평생 간직했어요. 그리고 빛나는 생각의 힘으로 하나님을 아는 기쁨을 세상에 전했답니다.",
+       "audio": "audio/10-3.mp3",
+       "dur": 13.69,
+       "cues": [
+        [
+         0.15,
+         "어느 날 밤 하나님을 깊이 만난"
+        ],
+        [
+         2.59,
+         "파스칼은, 그 기쁨을 종이에 적어"
+        ],
+        [
+         5.19,
+         "옷 속에 꿰매어 평생 간직했어요."
+        ],
+        [
+         8.22,
+         "그리고 빛나는 생각의"
+        ],
+        [
+         9.68,
+         "힘으로 하나님을 아는"
+        ],
+        [
+         11.46,
+         "기쁨을 세상에 전했답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 파스칼처럼 뛰어난 사고력과 집중력으로 재능을 빛내고 모두를 즐겁게 한 렘넌트가 있어요.",
+       "audio": "audio/10-4a.mp3",
+       "dur": 7.91,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 파스칼처럼 뛰어난"
+        ],
+        [
+         2.33,
+         "사고력과 집중력으로 재능을 빛내고"
+        ],
+        [
+         4.99,
+         "모두를 즐겁게 한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "파스칼의 사고력 망대 상, 2학년 유호진! 호진이의 밝은 에너지와 명석한 지성이 세상을 살리는 큰 힘으로 쓰임 받길 축복합니다.",
+       "audio": "audio/10-4b.mp3",
+       "dur": 10.17,
+       "cues": [
+        [
+         0.15,
+         "파스칼의 사고력 망대 상,"
+        ],
+        [
+         1.93,
+         "2학년 유호진!"
+        ],
+        [
+         3.53,
+         "호진이의 밝은 에너지와 명석한"
+        ],
+        [
+         5.83,
+         "지성이 세상을 살리는 큰"
+        ],
+        [
+         7.69,
+         "힘으로 쓰임 받길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 여정 속에서, 뛰어난 사고력과 집중력으로 진리를 탐구했던 파스칼처럼 유쾌한 분위기 메이커이자 빛나는 재능을 발휘하였기에 이 상을 줍니다. 호진이의 밝은 에너지와 명석한 지성이 세상을 살리는 큰 힘으로 쓰임 받을 것을 믿고 축복합니다."
+  },
+  {
+   "id": "11",
+   "name": "신은서",
+   "grade": "2학년",
+   "award": "코리 텐 붐의 진솔한 망대 상",
+   "hero": "코리 텐 붐",
+   "heroEn": "Corrie ten Boom",
+   "bgm": "audio/bgm-it-is-well.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/11-1.webp",
+     "particle": "firefly",
+     "icon": "clock",
+     "imagePrompt": "A narrow old Dutch street at night in the 1940s, one small watch shop with a warmly glowing window full of clocks, a kind woman with her hair in a bun at the door holding a lamp. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "깊은 어둠 속에서도 작은 시계방에 희망의 빛을 켰던 사람, 코리 텐 붐을 아시나요?",
+       "audio": "audio/11-1.mp3",
+       "dur": 6.35,
+       "cues": [
+        [
+         0.15,
+         "깊은 어둠 속에서도 작은"
+        ],
+        [
+         1.57,
+         "시계방에 희망의 빛을 켰던 사람,"
+        ],
+        [
+         4.17,
+         "코리 텐 붐을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/11-2.webp",
+     "particle": "ember",
+     "icon": "key",
+     "imagePrompt": "Inside an old Dutch house, the kind woman opening a hidden panel behind a bookshelf to a tiny safe room where a frightened family is being welcomed with blankets and a candle. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "전쟁이 한창이던 때, 네덜란드의 시계방 딸 코리는 쫓기는 유대인들을 집에 숨겨 주었어요. 벽 뒤에 작은 비밀의 방을 만들고, 두려움 속에서도 따뜻하게 사람들을 품었죠.",
+       "audio": "audio/11-2.mp3",
+       "dur": 13.16,
+       "cues": [
+        [
+         0.15,
+         "전쟁이 한창이던 때,"
+        ],
+        [
+         1.79,
+         "네덜란드의 시계방 딸 코리는 쫓기는"
+        ],
+        [
+         4.19,
+         "유대인들을 집에 숨겨 주었어요."
+        ],
+        [
+         7.12,
+         "벽 뒤에 작은 비밀의 방을 만들고,"
+        ],
+        [
+         9.64,
+         "두려움 속에서도 따뜻하게"
+        ],
+        [
+         11.56,
+         "사람들을 품었죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/11-3.webp",
+     "particle": "petal",
+     "icon": "heart",
+     "imagePrompt": "The same woman, older, walking through a field of tulips at sunrise with open arms, windmills in the distance, light breaking through clouds. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "코리는 무섭고 힘든 마음도 하나님께 솔직하게 털어놓았어요. 감옥에서도 말씀을 붙잡았고, 훗날에는 자신을 괴롭힌 사람까지 용서하며 온 세상에 하나님의 사랑을 전했답니다.",
+       "audio": "audio/11-3.mp3",
+       "dur": 13.66,
+       "cues": [
+        [
+         0.15,
+         "코리는 무섭고 힘든 마음도"
+        ],
+        [
+         2.07,
+         "하나님께 솔직하게 털어놓았어요."
+        ],
+        [
+         4.65,
+         "감옥에서도 말씀을 붙잡았고,"
+        ],
+        [
+         7.03,
+         "훗날에는 자신을 괴롭힌"
+        ],
+        [
+         8.93,
+         "사람까지 용서하며 온 세상에"
+        ],
+        [
+         11.25,
+         "하나님의 사랑을 전했답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 코리 텐 붐처럼 맑고 솔직한 마음과 생기발랄함을 보여준 렘넌트가 있어요.",
+       "audio": "audio/11-4a.mp3",
+       "dur": 7.02,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 코리 텐 붐처럼 맑고"
+        ],
+        [
+         2.41,
+         "솔직한 마음과 생기발랄함을"
+        ],
+        [
+         4.75,
+         "보여준 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "코리 텐 붐의 진솔한 망대 상, 2학년 신은서! 은서의 맑고 솔직한 마음이 많은 친구에게 용기와 힘을 주는 통로가 되길 축복합니다.",
+       "audio": "audio/11-4b.mp3",
+       "dur": 10.72,
+       "cues": [
+        [
+         0.15,
+         "코리 텐 붐의 진솔한 망대 상,"
+        ],
+        [
+         2.23,
+         "2학년 신은서!"
+        ],
+        [
+         3.77,
+         "은서의 맑고 솔직한 마음이"
+        ],
+        [
+         5.79,
+         "많은 친구에게 용기와 힘을"
+        ],
+        [
+         7.81,
+         "주는 통로가 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 언약 안에서, 따뜻한 마음과 솔직한 믿음으로 빛을 비춘 코리 텐 붐처럼 차분함 속에 생기발랄함과 진솔한 마음 표현을 보여주었기에 이 상을 줍니다. 은서의 맑고 솔직한 마음이 많은 친구에게 용기와 힘을 주는 축복이 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "12",
+   "name": "박재윤",
+   "grade": "5학년",
+   "award": "안데르센의 창작 망대 상",
+   "hero": "한스 크리스티안 안데르센",
+   "heroEn": "Hans Christian Andersen",
+   "bgm": "audio/bgm-all-the-way.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/12-1.webp",
+     "particle": "bubble",
+     "icon": "swan",
+     "imagePrompt": "A calm Danish pond at golden hour with a small grey duckling looking at the reflection of a white swan, a mermaid tail splashing playfully in the distant sea. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "미운 오리 새끼와 인어공주를 세상에 선물한 이야기꾼, 안데르센을 아시나요?",
+       "audio": "audio/12-1.mp3",
+       "dur": 6.04,
+       "cues": [
+        [
+         0.15,
+         "미운 오리 새끼와 인어공주를"
+        ],
+        [
+         1.99,
+         "세상에 선물한 이야기꾼,"
+        ],
+        [
+         3.93,
+         "안데르센을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/12-2.webp",
+     "particle": "page",
+     "icon": "scissors",
+     "imagePrompt": "A boy in a patched vest playing with a handmade wooden puppet theater by a window, paper cutouts of dancers, castles and swans hanging on strings, scissors and cloth scraps. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "구두 수선공의 아들이었던 안데르센은 아버지가 만들어 준 인형 극장에서 놀며 자랐어요. 인형 옷을 직접 짓고, 종이를 오려 재미있는 이야기를 만들어 냈죠.",
+       "audio": "audio/12-2.mp3",
+       "dur": 11.54,
+       "cues": [
+        [
+         0.15,
+         "구두 수선공의 아들이었던"
+        ],
+        [
+         2.13,
+         "안데르센은 아버지가 만들어 준"
+        ],
+        [
+         4.09,
+         "인형 극장에서 놀며 자랐어요."
+        ],
+        [
+         6.63,
+         "인형 옷을 직접 짓고, 종이를 오려"
+        ],
+        [
+         9.11,
+         "재미있는 이야기를 만들어 냈죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/12-3.webp",
+     "particle": "star",
+     "icon": "quill",
+     "imagePrompt": "A tall storyteller in a green coat and top hat reading to children on a cobbled Copenhagen harbor street at twilight, fairy tale figures made of starlight swirling above the colorful houses. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "안데르센은 놀림을 받아도 꿈을 포기하지 않았어요. 하나님이 자신의 길을 이끌어 주신다고 믿으며 써 내려간 동화들은, 지금도 온 세상 아이들에게 웃음과 위로를 준답니다.",
+       "audio": "audio/12-3.mp3",
+       "dur": 13.07,
+       "cues": [
+        [
+         0.15,
+         "안데르센은 놀림을 받아도"
+        ],
+        [
+         1.79,
+         "꿈을 포기하지 않았어요."
+        ],
+        [
+         3.79,
+         "하나님이 자신의 길을 이끌어"
+        ],
+        [
+         5.97,
+         "주신다고 믿으며 써 내려간"
+        ],
+        [
+         7.93,
+         "동화들은, 지금도 온 세상"
+        ],
+        [
+         9.93,
+         "아이들에게 웃음과 위로를 준답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 안데르센처럼 만드는 재능을 뽐내고 유쾌한 이야기로 주변을 환하게 한 렘넌트가 있어요.",
+       "audio": "audio/12-4a.mp3",
+       "dur": 7.61,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 안데르센처럼 만드는"
+        ],
+        [
+         2.49,
+         "재능을 뽐내고 유쾌한 이야기로"
+        ],
+        [
+         4.65,
+         "주변을 환하게 한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "안데르센의 창작 망대 상, 5학년 박재윤! 재윤이의 귀여운 매력이 세상을 웃게 하는 귀한 기쁨이 되길 축복합니다.",
+       "audio": "audio/12-4b.mp3",
+       "dur": 9.2,
+       "cues": [
+        [
+         0.15,
+         "안데르센의 창작 망대 상,"
+        ],
+        [
+         2.03,
+         "5학년 박재윤!"
+        ],
+        [
+         3.73,
+         "재윤이의 귀여운 매력이 세상을 웃게"
+        ],
+        [
+         6.09,
+         "하는 귀한 기쁨이 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 여정 속에서, 재미있는 이야기와 창작으로 세상에 웃음을 전한 안데르센처럼 만드는 재능을 뽐내고 유쾌한 이야기로 주변을 환하게 하였기에 이 상을 줍니다. 재윤이의 귀여운 매력이 세상을 웃게 하는 귀한 기쁨이 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "13",
+   "name": "안예지",
+   "grade": "5학년",
+   "award": "나이팅게일의 섬김 망대 상",
+   "hero": "플로렌스 나이팅게일",
+   "heroEn": "Florence Nightingale",
+   "bgm": "audio/bgm-nearer-my-god.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/13-1.webp",
+     "particle": "firefly",
+     "icon": "lantern",
+     "imagePrompt": "A gentle nurse in a grey dress, white apron and white cap walking down a dark stone corridor at night holding a glowing lamp, soft light on the walls. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "캄캄한 밤, 등불을 들고 아픈 사람들을 찾아다닌 ‘등불을 든 여인’, 나이팅게일을 아시나요?",
+       "audio": "audio/13-1.mp3",
+       "dur": 7.06,
+       "cues": [
+        [
+         0.15,
+         "캄캄한 밤, 등불을 들고 아픈"
+        ],
+        [
+         2.41,
+         "사람들을 찾아다닌 ‘등불을 든 여인’,"
+        ],
+        [
+         4.85,
+         "나이팅게일을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/13-2.webp",
+     "particle": "dust",
+     "icon": "bag",
+     "imagePrompt": "A sunny hospital ward in the 1850s, the nurse opening windows and arranging clean linens and medicine bottles, tidy rows of beds, fresh air moving the curtains. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "하나님의 부르심을 들은 나이팅게일은 간호사가 되어 전쟁터의 병원으로 떠났어요. 필요한 물건을 야무지게 챙기고, 더러운 병실을 깨끗이 청소하며 배운 것을 그대로 실천했죠.",
+       "audio": "audio/13-2.mp3",
+       "dur": 13.42,
+       "cues": [
+        [
+         0.15,
+         "하나님의 부르심을 들은"
+        ],
+        [
+         1.73,
+         "나이팅게일은 간호사가 되어"
+        ],
+        [
+         3.59,
+         "전쟁터의 병원으로 떠났어요."
+        ],
+        [
+         6.12,
+         "필요한 물건을 야무지게 챙기고,"
+        ],
+        [
+         8.46,
+         "더러운 병실을 깨끗이 청소하며"
+        ],
+        [
+         10.96,
+         "배운 것을 그대로 실천했죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/13-3.webp",
+     "particle": "ember",
+     "icon": "heart",
+     "imagePrompt": "Night in the hospital ward, the nurse leaning beside a bed with her lamp, comforting a resting patient, warm light spreading over the rows of beds, stars in the window. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "밤이 깊어도 나이팅게일의 등불은 꺼지지 않았어요. 한 사람 한 사람을 정성껏 돌본 그 섬김 덕분에 수많은 생명이 살아났고, 온 세상의 병원이 달라졌답니다.",
+       "audio": "audio/13-3.mp3",
+       "dur": 11.88,
+       "cues": [
+        [
+         0.15,
+         "밤이 깊어도 나이팅게일의"
+        ],
+        [
+         1.87,
+         "등불은 꺼지지 않았어요."
+        ],
+        [
+         3.61,
+         "한 사람 한 사람을 정성껏"
+        ],
+        [
+         5.41,
+         "돌본 그 섬김 덕분에"
+        ],
+        [
+         7.03,
+         "수많은 생명이 살아났고,"
+        ],
+        [
+         9.05,
+         "온 세상의 병원이 달라졌답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 나이팅게일처럼 준비물을 야무지게 챙기고 배운 것을 잘 실천한 워십팀 에이스 렘넌트가 있어요.",
+       "audio": "audio/13-4a.mp3",
+       "dur": 8.1,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 나이팅게일처럼"
+        ],
+        [
+         2.17,
+         "준비물을 야무지게 챙기고"
+        ],
+        [
+         4.01,
+         "배운 것을 잘 실천한 워십팀"
+        ],
+        [
+         5.99,
+         "에이스 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "나이팅게일의 섬김 망대 상, 5학년 안예지! 예지의 똘똘함과 헌신이 세상을 치유하는 아름다운 리더십으로 빛나길 축복합니다.",
+       "audio": "audio/13-4b.mp3",
+       "dur": 10.06,
+       "cues": [
+        [
+         0.15,
+         "나이팅게일의 섬김 망대 상,"
+        ],
+        [
+         2.21,
+         "5학년 안예지!"
+        ],
+        [
+         3.74,
+         "예지의 똘똘함과 헌신이"
+        ],
+        [
+         5.6,
+         "세상을 치유하는 아름다운"
+        ],
+        [
+         7.52,
+         "리더십으로 빛나길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”의 주역으로서, 철저한 준비성과 뛰어난 실행력을 보여준 나이팅게일처럼 준비물을 야무지게 챙기고 배운 것을 완벽히 실천하는 워십팀 에이스로 활약하였기에 이 상을 줍니다. 예지의 똘똘함과 헌신이 세상을 치유하는 아름다운 리더십으로 빛날 것을 믿고 축복합니다."
+  },
+  {
+   "id": "14",
+   "name": "김제은",
+   "grade": "5학년",
+   "award": "뉴턴의 통찰 망대 상",
+   "hero": "아이작 뉴턴",
+   "heroEn": "Isaac Newton",
+   "bgm": "audio/bgm-fathers-world.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/14-1.webp",
+     "particle": "leaf",
+     "icon": "apple",
+     "imagePrompt": "A thoughtful young man with long brown hair and a 17th-century coat sitting under an apple tree in an English orchard, a single red apple falling in golden light. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "떨어지는 사과 한 알에서 세상의 비밀을 발견한 과학자, 뉴턴을 아시나요?",
+       "audio": "audio/14-1.mp3",
+       "dur": 5.63,
+       "cues": [
+        [
+         0.15,
+         "떨어지는 사과 한 알에서"
+        ],
+        [
+         1.83,
+         "세상의 비밀을 발견한 과학자,"
+        ],
+        [
+         3.85,
+         "뉴턴을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/14-2.webp",
+     "particle": "dust",
+     "icon": "sun",
+     "imagePrompt": "A quiet boy in a countryside garden studying a sundial he carved on a stone wall, a small handmade toy windmill turning beside him, soft morning shadows. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "뉴턴은 말수가 적고 조용한 아이였어요. 하지만 작은 풍차와 해시계를 만들며, 남들이 그냥 지나치는 것도 가만히 들여다보고 ‘왜 그럴까?’ 하고 깊이 생각했죠.",
+       "audio": "audio/14-2.mp3",
+       "dur": 11.96,
+       "cues": [
+        [
+         0.15,
+         "뉴턴은 말수가 적고"
+        ],
+        [
+         1.21,
+         "조용한 아이였어요."
+        ],
+        [
+         3.02,
+         "하지만 작은 풍차와 해시계를"
+        ],
+        [
+         4.78,
+         "만들며, 남들이 그냥 지나치는 것도"
+        ],
+        [
+         7.54,
+         "가만히 들여다보고 ‘왜 그럴까?’"
+        ],
+        [
+         10.21,
+         "하고 깊이 생각했죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/14-3.webp",
+     "particle": "star",
+     "icon": "moon",
+     "imagePrompt": "The scientist on a hill at night beside a small telescope, looking up in wonder at a huge glowing moon and stars, faint golden arcs tracing the path of the moon and a falling apple. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "오랜 관찰 끝에 뉴턴은 사과를 떨어뜨리는 힘이 하늘의 달도 붙들고 있다는 것을 알아냈어요. 그는 이 놀라운 질서를 보며, 온 세상을 지으신 하나님을 높였답니다.",
+       "audio": "audio/14-3.mp3",
+       "dur": 11.97,
+       "cues": [
+        [
+         0.15,
+         "오랜 관찰 끝에 뉴턴은 사과를"
+        ],
+        [
+         2.19,
+         "떨어뜨리는 힘이 하늘의 달도"
+        ],
+        [
+         4.23,
+         "붙들고 있다는 것을 알아냈어요."
+        ],
+        [
+         6.95,
+         "그는 이 놀라운 질서를 보며, 온"
+        ],
+        [
+         8.97,
+         "세상을 지으신 하나님을 높였답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 뉴턴처럼 조용하고 의젓한 모습 속에 핵심을 빠르게 파악하는 영리함을 보여준 렘넌트가 있어요.",
+       "audio": "audio/14-4a.mp3",
+       "dur": 8.14,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 뉴턴처럼 조용하고 의젓한"
+        ],
+        [
+         2.85,
+         "모습 속에 핵심을 빠르게 파악하는"
+        ],
+        [
+         5.09,
+         "영리함을 보여준 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "뉴턴의 통찰 망대 상, 5학년 김제은! 제은이의 명석함이 복음의 지혜를 밝히는 귀한 도구로 쓰임 받길 축복합니다.",
+       "audio": "audio/14-4b.mp3",
+       "dur": 9.19,
+       "cues": [
+        [
+         0.15,
+         "뉴턴의 통찰 망대 상, 5학년 김제은!"
+        ],
+        [
+         3.22,
+         "제은이의 명석함이 복음의"
+        ],
+        [
+         5.1,
+         "지혜를 밝히는 귀한 도구로"
+        ],
+        [
+         7.16,
+         "쓰임 받길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 언약을 붙잡고, 차분한 관찰력으로 세상의 원리를 꿰뚫었던 뉴턴처럼 조용하고 의젓한 모습 속에 상황의 핵심을 빠르게 파악하는 영리함을 보여주었기에 이 상을 줍니다. 제은이의 명석함이 복음의 지혜를 밝히는 귀한 도구로 쓰임 받을 것을 믿고 축복합니다."
+  },
+  {
+   "id": "15",
+   "name": "박소유",
+   "grade": "4학년",
+   "award": "무디의 리더십 망대 상",
+   "hero": "디엘 무디",
+   "heroEn": "D. L. Moody",
+   "bgm": "audio/bgm-rescue-the-perishing.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/15-1.webp",
+     "particle": "dust",
+     "icon": "boot",
+     "imagePrompt": "A cheerful stout young man with a short beard and an apron in a cozy 1850s shoe shop, light pouring through the shop window as he looks up with joy, shelves of boots. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "구두 가게 점원에서 수많은 사람을 하나님께 이끈 전도자가 된 사람, 무디를 아시나요?",
+       "audio": "audio/15-1.mp3",
+       "dur": 6.65,
+       "cues": [
+        [
+         0.15,
+         "구두 가게 점원에서 수많은 사람을"
+        ],
+        [
+         2.51,
+         "하나님께 이끈 전도자가 된 사람,"
+        ],
+        [
+         4.87,
+         "무디를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/15-2.webp",
+     "particle": "leaf",
+     "icon": "bell",
+     "imagePrompt": "The same cheerful man walking through a lively Chicago street in the 1860s, leading a joyful parade of children toward a small wooden Sunday school building. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "무디는 학교를 오래 다니지 못했지만 누구보다 밝고 씩씩했어요. 시카고 골목을 누비며 아이들을 불러 모았고, 그가 시작한 주일학교는 천 명이 넘는 아이들로 북적였죠.",
+       "audio": "audio/15-2.mp3",
+       "dur": 12.33,
+       "cues": [
+        [
+         0.15,
+         "무디는 학교를 오래 다니지"
+        ],
+        [
+         1.77,
+         "못했지만 누구보다 밝고 씩씩했어요."
+        ],
+        [
+         4.69,
+         "시카고 골목을 누비며 아이들을 불러"
+        ],
+        [
+         7.39,
+         "모았고, 그가 시작한 주일학교는"
+        ],
+        [
+         9.67,
+         "천 명이 넘는 아이들로 북적였죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/15-3.webp",
+     "particle": "firefly",
+     "icon": "boat",
+     "imagePrompt": "The bearded preacher in a dark coat speaking with open arms on an outdoor stage at dusk, a great crowd holding small lights, a harbor with a sailing ship behind. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "무디는 하나님께 온전히 드려진 한 사람이 되기를 꿈꾸었어요. 그 뜨거운 마음으로 바다를 건너 여러 도시를 다니며, 셀 수 없이 많은 사람에게 복음을 전했답니다.",
+       "audio": "audio/15-3.mp3",
+       "dur": 11.71,
+       "cues": [
+        [
+         0.15,
+         "무디는 하나님께 온전히 드려진"
+        ],
+        [
+         2.27,
+         "한 사람이 되기를 꿈꾸었어요."
+        ],
+        [
+         4.57,
+         "그 뜨거운 마음으로 바다를 건너"
+        ],
+        [
+         6.69,
+         "여러 도시를 다니며, 셀 수 없이"
+        ],
+        [
+         8.73,
+         "많은 사람에게 복음을 전했답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 무디처럼 활기찬 에너지로 분위기를 이끌고 워십팀 리더로 책임감을 보여준 렘넌트가 있어요.",
+       "audio": "audio/15-4a.mp3",
+       "dur": 7.84,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 무디처럼 활기찬 에너지로"
+        ],
+        [
+         2.79,
+         "분위기를 이끌고 워십팀 리더로"
+        ],
+        [
+         5.11,
+         "책임감을 보여준 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "무디의 리더십 망대 상, 4학년 박소유! 소유의 당당한 리더십이 현장을 살리는 축복의 통로가 되길 축복합니다.",
+       "audio": "audio/15-4b.mp3",
+       "dur": 8.54,
+       "cues": [
+        [
+         0.15,
+         "무디의 리더십 망대 상,"
+        ],
+        [
+         1.67,
+         "4학년 박소유!"
+        ],
+        [
+         3.21,
+         "소유의 당당한 리더십이"
+        ],
+        [
+         4.69,
+         "현장을 살리는 축복의"
+        ],
+        [
+         6.29,
+         "통로가 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”를 세워가는 한 해 동안, 밝은 열정으로 수많은 사람을 이끌었던 디엘 무디처럼 활기찬 에너지로 분위기를 리드하고 워십팀 리더로서 책임감을 보여주었기에 이 상을 줍니다. 소유의 당당한 리더십이 현장을 살리는 축복의 통로가 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "16",
+   "name": "박온유",
+   "grade": "4학년",
+   "award": "윌버포스의 진심 망대 상",
+   "hero": "윌리엄 윌버포스",
+   "heroEn": "William Wilberforce",
+   "bgm": "audio/bgm-amazing-grace.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/16-1.webp",
+     "particle": "dust",
+     "icon": "heart",
+     "imagePrompt": "A slight young English gentleman in a blue 18th-century tailcoat standing on a bridge over the Thames at dawn, London spires and river mist, a thoughtful hopeful expression. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "포기하지 않는 진심으로 노예 제도에 맞선 사람, 윌버포스를 아시나요?",
+       "audio": "audio/16-1.mp3",
+       "dur": 5.22,
+       "cues": [
+        [
+         0.15,
+         "포기하지 않는 진심으로 노예 제도에"
+        ],
+        [
+         2.49,
+         "맞선 사람, 윌버포스를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/16-2.webp",
+     "particle": "ember",
+     "icon": "letter",
+     "imagePrompt": "The young statesman standing alone to speak in a candlelit 18th-century parliament chamber, rows of benches in shadow, a stack of letters in his hand, courage in his posture. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "영국의 젊은 정치인 윌버포스는 하나님을 만난 뒤, 노예로 팔려 가는 사람들의 눈물을 외면할 수 없었어요. 그들을 돕기로 결심했지만, 의회의 반대에 부딪혀 번번이 지고 말았죠.",
+       "audio": "audio/16-2.mp3",
+       "dur": 13.59,
+       "cues": [
+        [
+         0.15,
+         "영국의 젊은 정치인"
+        ],
+        [
+         1.53,
+         "윌버포스는 하나님을 만난 뒤,"
+        ],
+        [
+         4.11,
+         "노예로 팔려 가는 사람들의"
+        ],
+        [
+         6.11,
+         "눈물을 외면할 수 없었어요."
+        ],
+        [
+         8.54,
+         "그들을 돕기로 결심했지만, 의회의"
+        ],
+        [
+         10.9,
+         "반대에 부딪혀 번번이 지고 말았죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/16-3.webp",
+     "particle": "petal",
+     "icon": "dove",
+     "imagePrompt": "A joyful sunrise at a harbor, broken chains lying in the grass, families embracing and white doves rising, the older statesman smiling with tears on the shore. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "그래도 윌버포스는 진심을 담아 한 걸음씩 나아갔어요. 이십 년 만에 마침내 노예 무역을 막는 법이 통과되었죠! 하나님이 주신 따뜻한 마음이 세상을 바꾼 거예요.",
+       "audio": "audio/16-3.mp3",
+       "dur": 11.93,
+       "cues": [
+        [
+         0.15,
+         "그래도 윌버포스는 진심을"
+        ],
+        [
+         1.83,
+         "담아 한 걸음씩 나아갔어요."
+        ],
+        [
+         4.03,
+         "이십 년 만에 마침내 노예"
+        ],
+        [
+         5.65,
+         "무역을 막는 법이 통과되었죠!"
+        ],
+        [
+         8.26,
+         "하나님이 주신 따뜻한"
+        ],
+        [
+         9.48,
+         "마음이 세상을 바꾼 거예요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 윌버포스처럼 자신만의 속도로 마음을 열고 진솔하게 성장한 렘넌트가 있어요.",
+       "audio": "audio/16-4a.mp3",
+       "dur": 7.03,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 윌버포스처럼 자신만의"
+        ],
+        [
+         2.91,
+         "속도로 마음을 열고 진솔하게"
+        ],
+        [
+         4.97,
+         "성장한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "윌버포스의 진심 망대 상, 4학년 박온유! 온유의 순수하고 따뜻한 진심이 세상을 바꾸는 큰 믿음으로 자라나길 축복합니다.",
+       "audio": "audio/16-4b.mp3",
+       "dur": 9.99,
+       "cues": [
+        [
+         0.15,
+         "윌버포스의 진심 망대 상,"
+        ],
+        [
+         2.07,
+         "4학년 박온유!"
+        ],
+        [
+         3.6,
+         "온유의 순수하고 따뜻한"
+        ],
+        [
+         5.18,
+         "진심이 세상을 바꾸는 큰"
+        ],
+        [
+         7.06,
+         "믿음으로 자라나길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 시간표 속에서, 진심 어린 발걸음으로 세상을 변화시킨 윌버포스처럼 자신만의 속도로 마음을 열고 진솔하게 성장하는 모습을 보여주었기에 이 상을 줍니다. 온유의 순수하고 따뜻한 진심이 세상을 바꾸는 큰 믿음으로 자라날 것을 믿고 축복합니다."
+  },
+  {
+   "id": "17",
+   "name": "신현서",
+   "grade": "4학년",
+   "award": "에릭 리델의 열정 망대 상",
+   "hero": "에릭 리델",
+   "heroEn": "Eric Liddell",
+   "bgm": "audio/bgm-to-god-be-the-glory.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/17-1.webp",
+     "particle": "dust",
+     "icon": "shoe",
+     "imagePrompt": "A fair-haired young runner in 1920s white athletic clothes jogging along a Scottish beach at sunrise, sea spray and hills behind. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "올림픽 금메달보다 하나님을 더 사랑했던 달리기 선수, 에릭 리델을 아시나요?",
+       "audio": "audio/17-1.mp3",
+       "dur": 5.98,
+       "cues": [
+        [
+         0.15,
+         "올림픽 금메달보다 하나님을"
+        ],
+        [
+         2.15,
+         "더 사랑했던 달리기 선수,"
+        ],
+        [
+         3.93,
+         "에릭 리델을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/17-2.webp",
+     "particle": "petal",
+     "icon": "stopwatch",
+     "imagePrompt": "The runner sprinting on a cinder track in a 1924 stadium, head thrown back and arms wide with joy, crowds and pennants blurred in the background. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "오래전 파리 올림픽에서, 리델은 주일에 열리는 백 미터 경기를 포기했어요. 대신 자신의 주 종목이 아닌 사백 미터에 나가, 고개를 뒤로 젖히고 온 힘을 다해 달렸죠.",
+       "audio": "audio/17-2.mp3",
+       "dur": 12.36,
+       "cues": [
+        [
+         0.15,
+         "오래전 파리 올림픽에서,"
+        ],
+        [
+         1.97,
+         "리델은 주일에 열리는 백"
+        ],
+        [
+         3.57,
+         "미터 경기를 포기했어요."
+        ],
+        [
+         5.78,
+         "대신 자신의 주 종목이 아닌"
+        ],
+        [
+         7.68,
+         "사백 미터에 나가, 고개를 뒤로"
+        ],
+        [
+         10.16,
+         "젖히고 온 힘을 다해 달렸죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/17-3.webp",
+     "particle": "firefly",
+     "icon": "medal",
+     "imagePrompt": "The same man, now a missionary teacher in simple clothes, running with happy children along a village path in northern China at golden hour, a small medal glowing softly in the sky like a sun. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "결과는 놀랍게도 세계 신기록과 금메달이었어요! 하지만 리델은 모든 영광을 하나님께 돌리고 중국 선교사가 되었죠. 그곳에서도 늘 다른 사람을 먼저 배려하며, 믿음의 경주를 달렸답니다.",
+       "audio": "audio/17-3.mp3",
+       "dur": 13.9,
+       "cues": [
+        [
+         0.15,
+         "결과는 놀랍게도 세계"
+        ],
+        [
+         1.45,
+         "신기록과 금메달이었어요!"
+        ],
+        [
+         3.72,
+         "하지만 리델은 모든 영광을 하나님께"
+        ],
+        [
+         6.42,
+         "돌리고 중국 선교사가 되었죠."
+        ],
+        [
+         8.75,
+         "그곳에서도 늘 다른"
+        ],
+        [
+         9.79,
+         "사람을 먼저 배려하며,"
+        ],
+        [
+         11.69,
+         "믿음의 경주를 달렸답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 리델처럼 육상 훈련을 향한 뜨거운 열정과 친구를 배려하는 성숙함을 보여준 렘넌트가 있어요.",
+       "audio": "audio/17-4a.mp3",
+       "dur": 8.04,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 리델처럼 육상 훈련을 향한"
+        ],
+        [
+         2.95,
+         "뜨거운 열정과 친구를 배려하는"
+        ],
+        [
+         5.35,
+         "성숙함을 보여준 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "에릭 리델의 열정 망대 상, 4학년 신현서! 현서의 열정과 의젓함이 세상을 이기는 승리의 증거가 되길 축복합니다.",
+       "audio": "audio/17-4b.mp3",
+       "dur": 9.01,
+       "cues": [
+        [
+         0.15,
+         "에릭 리델의 열정 망대 상,"
+        ],
+        [
+         1.95,
+         "4학년 신현서!"
+        ],
+        [
+         3.6,
+         "현서의 열정과 의젓함이"
+        ],
+        [
+         5.36,
+         "세상을 이기는 승리의"
+        ],
+        [
+         6.9,
+         "증거가 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 언약 속에서, 하나님께 영광 돌리며 트랙을 질주한 육상 영웅 에릭 리델처럼 육상 훈련을 향한 뜨거운 열정과 친구를 배려하는 성숙함을 보여주었기에 이 상을 줍니다. 현서의 열정과 의젓함이 세상을 이기는 승리의 증거가 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "18",
+   "name": "허은재",
+   "grade": "4학년",
+   "award": "테일러의 도전 망대 상",
+   "hero": "허드슨 테일러",
+   "heroEn": "Hudson Taylor",
+   "bgm": "audio/bgm-what-a-friend.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/18-1.webp",
+     "particle": "bubble",
+     "icon": "boat",
+     "imagePrompt": "A three-masted sailing ship crossing a wide sparkling sea at sunrise, a young man in a Victorian coat at the bow holding a small Bible, gulls overhead. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "머나먼 중국을 마음에 품고 바다를 건넌 선교사, 허드슨 테일러를 아시나요?",
+       "audio": "audio/18-1.mp3",
+       "dur": 5.92,
+       "cues": [
+        [
+         0.15,
+         "머나먼 중국을 마음에"
+        ],
+        [
+         1.63,
+         "품고 바다를 건넌 선교사,"
+        ],
+        [
+         3.47,
+         "허드슨 테일러를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/18-2.webp",
+     "particle": "petal",
+     "icon": "flower",
+     "imagePrompt": "The young missionary in a long blue Qing-era robe sharing tea and talking with smiling villagers under plum blossoms in a 19th-century Chinese village. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "몸이 약하고 마음이 여렸던 테일러는 스물한 살에 배를 타고 중국으로 떠났어요. 그는 중국 사람들과 똑같은 옷을 입고, 그들의 말을 배우며 다정한 친구가 되었죠.",
+       "audio": "audio/18-2.mp3",
+       "dur": 12.25,
+       "cues": [
+        [
+         0.15,
+         "몸이 약하고 마음이 여렸던"
+        ],
+        [
+         2.01,
+         "테일러는 스물한 살에 배를"
+        ],
+        [
+         3.87,
+         "타고 중국으로 떠났어요."
+        ],
+        [
+         6.08,
+         "그는 중국 사람들과 똑같은"
+        ],
+        [
+         7.82,
+         "옷을 입고, 그들의 말을"
+        ],
+        [
+         9.64,
+         "배우며 다정한 친구가 되었죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/18-3.webp",
+     "particle": "firefly",
+     "icon": "compass",
+     "imagePrompt": "The missionary in a blue robe walking a mountain path into misty inland China at dusk with a lantern, a long line of small lights following behind him. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "지치고 힘들 때마다 테일러는 하나님께 솔직한 마음을 쏟아 놓았어요. 그리고 다시 일어나 아무도 가지 않던 깊은 내륙까지 나아갔고, 수백 명의 선교사가 그 길을 함께했답니다.",
+       "audio": "audio/18-3.mp3",
+       "dur": 13.23,
+       "cues": [
+        [
+         0.15,
+         "지치고 힘들 때마다"
+        ],
+        [
+         1.67,
+         "테일러는 하나님께 솔직한"
+        ],
+        [
+         3.37,
+         "마음을 쏟아 놓았어요."
+        ],
+        [
+         5.45,
+         "그리고 다시 일어나 아무도 가지"
+        ],
+        [
+         7.71,
+         "않던 깊은 내륙까지 나아갔고,"
+        ],
+        [
+         9.93,
+         "수백 명의 선교사가"
+        ],
+        [
+         11.27,
+         "그 길을 함께했답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 테일러처럼 다양한 활동에 적극적으로 도전하며 가능성을 넓혀 간 렘넌트가 있어요.",
+       "audio": "audio/18-4a.mp3",
+       "dur": 7.2,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 테일러처럼 다양한"
+        ],
+        [
+         2.51,
+         "활동에 적극적으로 도전하며"
+        ],
+        [
+         4.15,
+         "가능성을 넓혀 간 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "테일러의 도전 망대 상, 4학년 허은재! 은재의 솔직한 열정이 세계를 품는 귀한 여정으로 이어지길 축복합니다.",
+       "audio": "audio/18-4b.mp3",
+       "dur": 8.68,
+       "cues": [
+        [
+         0.15,
+         "테일러의 도전 망대 상,"
+        ],
+        [
+         1.73,
+         "4학년 허은재!"
+        ],
+        [
+         3.32,
+         "은재의 솔직한 열정이 세계를 품는"
+        ],
+        [
+         5.48,
+         "귀한 여정으로 이어지길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 여정 속에서, 부드러운 마음속에 뜨거운 도전 정신을 품었던 허드슨 테일러처럼 다양한 활동에 적극적으로 참여하며 자신의 가능성을 넓혀갔기에 이 상을 줍니다. 은재의 솔직한 열정이 세계를 품는 귀한 여정으로 이어질 것을 믿고 축복합니다."
+  },
+  {
+   "id": "19",
+   "name": "임시온",
+   "grade": "3학년",
+   "award": "위클리프의 말씀 망대 상",
+   "hero": "존 위클리프",
+   "heroEn": "John Wycliffe",
+   "bgm": "audio/bgm-wonderful-words.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/19-1.webp",
+     "particle": "dust",
+     "icon": "book",
+     "imagePrompt": "A medieval English scholar with a long grey beard, dark robe and soft cap holding an open glowing Bible at the doorway of a stone chapel, villagers gathering in morning light. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "모든 사람이 자기 나라 말로 성경을 읽게 하고 싶었던 사람, 위클리프를 아시나요?",
+       "audio": "audio/19-1.mp3",
+       "dur": 6.2,
+       "cues": [
+        [
+         0.15,
+         "모든 사람이 자기 나라 말로"
+        ],
+        [
+         2.09,
+         "성경을 읽게 하고 싶었던 사람,"
+        ],
+        [
+         4.11,
+         "위클리프를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/19-2.webp",
+     "particle": "ember",
+     "icon": "quill",
+     "imagePrompt": "The same scholar translating at a wooden desk in a stone tower room by candlelight, large manuscripts, quills and ink around him, a small arched window with blue dusk. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "옛날 영국의 성경은 어려운 라틴어로 쓰여 있어서, 보통 사람들은 읽을 수 없었어요. 위클리프는 누구나 말씀을 알아야 한다고 믿고, 성경을 영어로 옮기는 일에 앞장섰죠.",
+       "audio": "audio/19-2.mp3",
+       "dur": 13.79,
+       "cues": [
+        [
+         0.15,
+         "옛날 영국의 성경은 어려운"
+        ],
+        [
+         2.05,
+         "라틴어로 쓰여 있어서,"
+        ],
+        [
+         3.83,
+         "보통 사람들은 읽을 수 없었어요."
+        ],
+        [
+         6.6,
+         "위클리프는 누구나 말씀을"
+        ],
+        [
+         8.58,
+         "알아야 한다고 믿고, 성경을"
+        ],
+        [
+         10.96,
+         "영어로 옮기는 일에 앞장섰죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/19-3.webp",
+     "particle": "page",
+     "icon": "page",
+     "imagePrompt": "Two humble travelers in simple robes reading a handwritten book aloud to farmers and children in a green English village, pages glowing softly and drifting like birds over the fields. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "반대하는 사람들이 많았지만 그는 멈추지 않았어요. 제자들은 한 글자 한 글자 손으로 베낀 말씀을 들고 마을마다 찾아갔고, 말씀은 사람들의 삶 속에 살아 움직였답니다.",
+       "audio": "audio/19-3.mp3",
+       "dur": 13.5,
+       "cues": [
+        [
+         0.15,
+         "반대하는 사람들이 많았지만"
+        ],
+        [
+         1.83,
+         "그는 멈추지 않았어요."
+        ],
+        [
+         3.73,
+         "제자들은 한 글자 한 글자 손으로"
+        ],
+        [
+         6.35,
+         "베낀 말씀을 들고 마을마다"
+        ],
+        [
+         8.45,
+         "찾아갔고, 말씀은 사람들의"
+        ],
+        [
+         10.93,
+         "삶 속에 살아 움직였답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 위클리프처럼 말씀을 깊이 묵상하고 삶에 실천하며 밝게 포럼한 렘넌트가 있어요.",
+       "audio": "audio/19-4a.mp3",
+       "dur": 7.49,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 위클리프처럼 말씀을"
+        ],
+        [
+         2.63,
+         "깊이 묵상하고 삶에 실천하며"
+        ],
+        [
+         5.01,
+         "밝게 포럼한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "위클리프의 말씀 망대 상, 3학년 임시온! 시온이의 실천하는 믿음이 살아있는 말씀의 증거가 되길 축복합니다.",
+       "audio": "audio/19-4b.mp3",
+       "dur": 8.75,
+       "cues": [
+        [
+         0.15,
+         "위클리프의 말씀 망대 상,"
+        ],
+        [
+         1.99,
+         "3학년 임시온!"
+        ],
+        [
+         3.6,
+         "시온이의 실천하는 믿음이 살아있는"
+        ],
+        [
+         6.22,
+         "말씀의 증거가 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 언약을 붙잡고, 누구나 말씀을 삶에 적용할 수 있도록 성경을 연구했던 위클리프처럼 밝고 긍정적인 마음으로 말씀을 깊이 묵상하고 구체적으로 포럼하였기에 이 상을 줍니다. 시온이의 실천하는 믿음이 살아있는 말씀의 증거가 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "20",
+   "name": "유다온",
+   "grade": "3학년",
+   "award": "손양원의 예배 망대 상",
+   "hero": "손양원 목사",
+   "heroEn": "Pastor Son Yang-won",
+   "bgm": "audio/bgm-faith-of-our-fathers.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/20-1.webp",
+     "particle": "firefly",
+     "icon": "bell",
+     "imagePrompt": "A small Korean church by the sea at dusk in the 1930s with warm light in its windows and a bell, a gentle Korean pastor in a dark coat with a Bible walking toward it. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "어떤 어려움 속에서도 예배를 놓지 않은 ‘사랑의 원자탄’, 손양원 목사님을 아시나요?",
+       "audio": "audio/20-1.mp3",
+       "dur": 6.46,
+       "cues": [
+        [
+         0.15,
+         "어떤 어려움 속에서도 예배를"
+        ],
+        [
+         2.29,
+         "놓지 않은 ‘사랑의 원자탄’,"
+        ],
+        [
+         3.99,
+         "손양원 목사님을 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/20-2.webp",
+     "particle": "petal",
+     "icon": "heart",
+     "imagePrompt": "The Korean pastor sitting with villagers in white hanbok at a seaside village, holding their hands kindly, azaleas blooming, calm blue bay. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "손양원 목사님은 모두가 피하던 한센병 환자들의 다정한 친구가 되어 주었어요. 일본이 신사에 절하라고 강요할 때도, 오직 하나님만 예배하겠다며 여러 해 감옥 생활을 견뎠죠.",
+       "audio": "audio/20-2.mp3",
+       "dur": 13.04,
+       "cues": [
+        [
+         0.15,
+         "손양원 목사님은 모두가"
+        ],
+        [
+         1.85,
+         "피하던 한센병 환자들의"
+        ],
+        [
+         3.59,
+         "다정한 친구가 되어 주었어요."
+        ],
+        [
+         6,
+         "일본이 신사에 절하라고 강요할"
+        ],
+        [
+         8.36,
+         "때도, 오직 하나님만 예배하겠다며"
+        ],
+        [
+         10.66,
+         "여러 해 감옥 생활을 견뎠죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/20-3.webp",
+     "particle": "star",
+     "icon": "book",
+     "imagePrompt": "The pastor praying in a small dark cell with a high window, a beam of moonlight falling on an open Bible, the light turning into soft petals and stars. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "차가운 감옥에서도 목사님은 날마다 말씀을 붙잡고 예배했어요. 훗날에는 두 아들을 잃게 한 청년까지 용서하고 아들로 삼으며, 하나님의 큰 사랑을 보여 주었답니다.",
+       "audio": "audio/20-3.mp3",
+       "dur": 12.56,
+       "cues": [
+        [
+         0.15,
+         "차가운 감옥에서도 목사님은"
+        ],
+        [
+         2.23,
+         "날마다 말씀을 붙잡고 예배했어요."
+        ],
+        [
+         5.05,
+         "훗날에는 두 아들을 잃게 한"
+        ],
+        [
+         6.75,
+         "청년까지 용서하고 아들로 삼으며,"
+        ],
+        [
+         9.57,
+         "하나님의 큰 사랑을"
+        ],
+        [
+         11.11,
+         "보여 주었답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 손양원 목사님처럼 예배를 소중히 여기고 말씀을 정성껏 기록한 렘넌트가 있어요.",
+       "audio": "audio/20-4a.mp3",
+       "dur": 7.45,
+       "cues": [
+        [
+         0.15,
+         "올 한 해, 손양원 목사님처럼"
+        ],
+        [
+         2.65,
+         "예배를 소중히 여기고 말씀을"
+        ],
+        [
+         4.73,
+         "정성껏 기록한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "손양원의 예배 망대 상, 3학년 유다온! 다온이의 귀한 중심이 흔들리지 않는 승리의 발판이 되길 축복합니다.",
+       "audio": "audio/20-4b.mp3",
+       "dur": 8.31,
+       "cues": [
+        [
+         0.15,
+         "손양원의 예배 망대 상,"
+        ],
+        [
+         1.65,
+         "3학년 유다온!"
+        ],
+        [
+         3.21,
+         "다온이의 귀한 중심이 흔들리지 않는"
+        ],
+        [
+         5.69,
+         "승리의 발판이 되길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”를 세워가는 한 해 동안, 어떤 시련 속에서도 예배를 놓지 않았던 손양원 목사님처럼 어려운 상황에서도 예배에 성공하려 애쓰고 말씀을 정성껏 기록하였기에 이 상을 줍니다. 다온이의 귀한 중심이 흔들리지 않는 승리의 발판이 될 것을 믿고 축복합니다."
+  },
+  {
+   "id": "21",
+   "name": "안윤지",
+   "grade": "3학년",
+   "award": "웨슬리의 서밋 망대 상",
+   "hero": "존 웨슬리",
+   "heroEn": "John Wesley",
+   "bgm": "audio/bgm-o-for-a-thousand-tongues.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/21-1.webp",
+     "particle": "star",
+     "icon": "candle",
+     "imagePrompt": "Before dawn in an 18th-century English room, a man with long white hair and a black clerical robe kneeling in prayer by a candle, deep blue sky with the first line of light in the window. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "매일 새벽 네 시, 기도로 하루를 열며 시대를 깨운 사람, 웨슬리를 아시나요?",
+       "audio": "audio/21-1.mp3",
+       "dur": 5.96,
+       "cues": [
+        [
+         0.15,
+         "매일 새벽 네 시, 기도로"
+        ],
+        [
+         1.71,
+         "하루를 열며 시대를 깨운 사람,"
+        ],
+        [
+         4.09,
+         "웨슬리를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/21-2.webp",
+     "particle": "ember",
+     "icon": "clock",
+     "imagePrompt": "A group of young Oxford students in the 1730s reading the Bible and praying together around a candlelit table, a tall clock on the wall, stone arches. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "웨슬리는 대학 시절부터 친구들과 시간을 정해 기도하고 말씀을 읽었어요. 얼마나 규칙적이었는지, 사람들은 그들을 ‘규칙쟁이’라고 불렀죠.",
+       "audio": "audio/21-2.mp3",
+       "dur": 10.59,
+       "cues": [
+        [
+         0.15,
+         "웨슬리는 대학 시절부터"
+        ],
+        [
+         1.89,
+         "친구들과 시간을 정해"
+        ],
+        [
+         3.33,
+         "기도하고 말씀을 읽었어요."
+        ],
+        [
+         5.6,
+         "얼마나 규칙적이었는지, 사람들은"
+        ],
+        [
+         8.08,
+         "그들을 ‘규칙쟁이’라고 불렀죠."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/21-3.webp",
+     "particle": "dust",
+     "icon": "horseshoe",
+     "imagePrompt": "The white-haired preacher in a black robe riding a brown horse along a country road through green English hills at sunrise, a book in his hand, village church ahead. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "그는 평생 말을 타고 수많은 마을을 찾아다니며, 사만 번이나 말씀을 전했다고 해요. 날마다 하나님과 만나는 꾸준한 시간이, 잠든 시대를 깨우는 힘이 되었답니다.",
+       "audio": "audio/21-3.mp3",
+       "dur": 12.12,
+       "cues": [
+        [
+         0.15,
+         "그는 평생 말을 타고"
+        ],
+        [
+         1.37,
+         "수많은 마을을 찾아다니며,"
+        ],
+        [
+         3.63,
+         "사만 번이나 말씀을 전했다고 해요."
+        ],
+        [
+         6.27,
+         "날마다 하나님과 만나는"
+        ],
+        [
+         8.07,
+         "꾸준한 시간이, 잠든 시대를"
+        ],
+        [
+         10.13,
+         "깨우는 힘이 되었답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 웨슬리처럼 기도수첩과 3오늘, 서밋타임, 7·7·7을 매일 성실하게 앞장서 실천한 렘넌트가 있어요.",
+       "audio": "audio/21-4a.mp3",
+       "dur": 9.23,
+       "cues": [
+        [
+         0.15,
+         "올 한 해,"
+        ],
+        [
+         0.99,
+         "웨슬리처럼 기도수첩과 3오늘,"
+        ],
+        [
+         3.63,
+         "서밋타임, 7·7·7을 매일 성실하게"
+        ],
+        [
+         6.45,
+         "앞장서 실천한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "웨슬리의 서밋 망대 상, 3학년 안윤지! 윤지의 꾸준함이 세상을 바꾸는 영적 서밋의 응답으로 이어지길 축복합니다.",
+       "audio": "audio/21-4b.mp3",
+       "dur": 9.38,
+       "cues": [
+        [
+         0.15,
+         "웨슬리의 서밋 망대 상,"
+        ],
+        [
+         1.81,
+         "3학년 안윤지!"
+        ],
+        [
+         3.37,
+         "윤지의 꾸준함이 세상을"
+        ],
+        [
+         5.25,
+         "바꾸는 영적 서밋의 응답으로"
+        ],
+        [
+         7.51,
+         "이어지길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대”의 파수꾼으로서, 규칙적인 기도 습관으로 시대를 깨웠던 존 웨슬리처럼 기도수첩, 3오늘, 서밋타임, 7·7·7을 매일 성실하게 앞장서 실천하였기에 이 상을 줍니다. 윤지의 꾸준함이 세상을 바꾸는 영적 서밋의 응답으로 이어질 것을 믿고 축복합니다."
+  },
+  {
+   "id": "22",
+   "name": "정아영",
+   "grade": "3학년",
+   "award": "뮬러의 기도 망대 상",
+   "hero": "조지 뮬러",
+   "heroEn": "George Müller",
+   "bgm": "audio/bgm-god-will-take-care.mp3",
+   "scenes": [
+    {
+     "scene": 1,
+     "title": "오프닝",
+     "image": "images/22-1.webp",
+     "particle": "petal",
+     "icon": "pray",
+     "imagePrompt": "A large warm brick orphan house in Victorian Bristol at sunrise, a kind man with white side whiskers and a black coat walking hand in hand with children toward the door. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "오직 기도로 만 명이 넘는 고아를 돌본 사람, 조지 뮬러를 아시나요?",
+       "audio": "audio/22-1.mp3",
+       "dur": 5.35,
+       "cues": [
+        [
+         0.15,
+         "오직 기도로 만 명이 넘는 고아를"
+        ],
+        [
+         2.45,
+         "돌본 사람, 조지 뮬러를 아시나요?"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 2,
+     "title": "삶",
+     "image": "images/22-2.webp",
+     "particle": "dust",
+     "icon": "bowl",
+     "imagePrompt": "A long wooden breakfast table with empty bowls, many children and the kind man with heads bowed in thankful prayer, morning light through tall windows. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "어느 날 아침, 고아원에 먹을 것이 하나도 없었어요. 하지만 뮬러는 아이들을 식탁에 앉히고 먼저 감사 기도를 드렸죠. 바로 그때, 똑똑! 문 두드리는 소리가 들렸어요.",
+       "audio": "audio/22-2.mp3",
+       "dur": 12.43,
+       "cues": [
+        [
+         0.15,
+         "어느 날 아침, 고아원에"
+        ],
+        [
+         1.91,
+         "먹을 것이 하나도 없었어요."
+        ],
+        [
+         3.97,
+         "하지만 뮬러는 아이들을 식탁에"
+        ],
+        [
+         6.19,
+         "앉히고 먼저 감사 기도를 드렸죠."
+        ],
+        [
+         8.79,
+         "바로 그때, 똑똑!"
+        ],
+        [
+         10.4,
+         "문 두드리는 소리가 들렸어요."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 3,
+     "title": "믿음",
+     "image": "images/22-3.webp",
+     "particle": "firefly",
+     "icon": "bread",
+     "imagePrompt": "The front door opening to golden light, a baker with a big basket of fresh bread and a milkman with a cart, delighted children gathering around, the kind man holding a small notebook. Warm hand-painted watercolor and gouache children's storybook illustration, soft paper texture, visible brush edges, gentle golden light, muted warm palette, simple friendly faces, historically accurate clothing. Vertical 9:16 full-bleed composition, main subject in the upper two thirds, calm uncluttered area in the bottom quarter for subtitles. No text, no letters, no watermark, no border, no photorealism.",
+     "parts": [
+      {
+       "text": "문밖에는 빵을 구워 온 빵집 주인과, 수레가 고장 난 우유 장수가 서 있었어요. 뮬러는 작은 일도 꼼꼼히 기도 노트에 적으며, 평생 수만 번의 기도 응답을 받았답니다.",
+       "audio": "audio/22-3.mp3",
+       "dur": 12.52,
+       "cues": [
+        [
+         0.15,
+         "문밖에는 빵을 구워 온 빵집 주인과,"
+        ],
+        [
+         2.87,
+         "수레가 고장 난 우유"
+        ],
+        [
+         4.13,
+         "장수가 서 있었어요."
+        ],
+        [
+         6.13,
+         "뮬러는 작은 일도 꼼꼼히 기도"
+        ],
+        [
+         8.11,
+         "노트에 적으며, 평생 수만"
+        ],
+        [
+         9.99,
+         "번의 기도 응답을 받았답니다."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "scene": 4,
+     "title": "엔딩 언박싱",
+     "image": "images/ending.webp",
+     "particle": "star",
+     "parts": [
+      {
+       "text": "올 한 해, 뮬러처럼 차분하고 꼼꼼하게 최선을 다하며 어려운 일에도 기도로 도전한 렘넌트가 있어요.",
+       "audio": "audio/22-4a.mp3",
+       "dur": 7.62,
+       "cues": [
+        [
+         0.15,
+         "올 한 해,"
+        ],
+        [
+         0.93,
+         "뮬러처럼 차분하고 꼼꼼하게"
+        ],
+        [
+         2.95,
+         "최선을 다하며 어려운 일에도"
+        ],
+        [
+         5.11,
+         "기도로 도전한 렘넌트가 있어요."
+        ]
+       ]
+      },
+      {
+       "text": "뮬러의 기도 망대 상, 3학년 정아영! 아영이의 믿음의 도전이 살아있는 기도의 응답으로 열매 맺길 축복합니다.",
+       "audio": "audio/22-4b.mp3",
+       "dur": 8.54,
+       "cues": [
+        [
+         0.15,
+         "뮬러의 기도 망대 상, 3학년 정아영!"
+        ],
+        [
+         3.06,
+         "아영이의 믿음의 도전이"
+        ],
+        [
+         4.52,
+         "살아있는 기도의 응답으로"
+        ],
+        [
+         6.36,
+         "열매 맺길 축복합니다."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "certificate": "위 렘넌트는 2026년 “하나님 나라의 망대” 언약 안에서, 포기 없는 기도로 수많은 응답을 받은 조지 뮬러처럼 차분하고 꼼꼼하게 최선을 다하며 어려운 일에도 기도로 도전하였기에 이 상을 줍니다. 아영이의 믿음의 도전이 살아있는 기도의 응답으로 열매 맺을 것을 믿고 축복합니다."
+  }
+ ]
+}
